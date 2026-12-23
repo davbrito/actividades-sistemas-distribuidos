@@ -17,14 +17,14 @@
   "license": "MIT",
   "description": "",
   "dependencies": {
-    "@hono/node-server": "^1.19.15",
+    "@hono/node-server": "^2.1.6",
     "commander": "^12.1.0",
     "execa": "^9.3.1",
-    "hono": "^4.13.14",
-    "json-server": "^1.0.0-beta.2",
+    "hono": "^4.13.28",
+    "json-server": "^1.0.0-beta.15",
     "lodash": "^4.18.1",
     "lodash-es": "^4.18.1",
-    "mysql2": "^3.23.1",
+    "mysql2": "^3.25.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "tsx": "^4.23.15"
@@ -37,14 +37,14 @@
     "@types/node": "^22.5.4",
     "@types/react": "^18.3.5",
     "@types/react-dom": "^18.3.0",
-    "@typescript-eslint/eslint-plugin": "^8.5.0",
-    "@typescript-eslint/parser": "^8.5.0",
+    "@typescript-eslint/eslint-plugin": "^8.77.0",
+    "@typescript-eslint/parser": "^8.77.0",
     "eslint": "^9.10.0",
     "eslint-plugin-react": "^7.35.2",
     "eslint-plugin-react-hooks": "^4.6.2",
     "globals": "^15.9.0",
     "prettier": "^3.3.3",
     "prettier-plugin-jsdoc": "^1.3.0",
-    "typescript-eslint": "^8.5.0"
+    "typescript-eslint": "^8.77.0"
   }
 }
